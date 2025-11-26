@@ -1,11 +1,29 @@
-Objectif principal:
-Joué sur un damier de 10x10, chaque joueur possède des pions au départ, disposés sur les cases.
+Objectif principal: Le project a pour objectif de designer et developper notre propre version du jeux de Dame. 
 
-Les pions se déplacent en diagonale en avant seulement et une case à la fois
-Lorsqu'un pion atteint la dernière rangée du camp adverse, il devient une dame qui peut se déplacer en diagonale sur plusieurs cases dans toutes les directions.
+Résultat attendu: Un jeux entièrement fonctionel, Avec une interface graphique, description et documentation.
 
-Les prises:
-* Si tu peux capturer un pion, tu dois le faire, même si cela te met dans une mauvaise position.
-* Et s’il y a plusieurs prises possibles, tu dois choisir celle qui prend le plus de pions.
+**FONCTIONALITEES**:
+Affichage de la planche du jeux:
+* 10x10 (international)
+* Couleur plateau (Noir & blanche)
+* Couleur pions (Gris vs Bleu)
 
-Le joueur qui n'a plus de pions OU ne peut plus jouer a perdu la partie
+Mouvement: 
+Pions: Devant & Diagonal
+Dame: Diangonal toutes les directions
+mechanique de capture: 
+* Les joueurs doivent capturer le pion de l'opposant des que la capture est possible
+* capture a la suite
+* Transformation en dame: 
+* Quand un pion atteint la dernière ligne
+
+Victoire: Quand un joueur ne peux plus deplacer ou n'a plus de pions
+
+**Taches**
+Création d'interface graphique
+Coder en python
+Design des pions et du plateau
+
+
+
+
