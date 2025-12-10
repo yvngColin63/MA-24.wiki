@@ -6,16 +6,16 @@
 
 # Mouvements
 - Pions simples : avancent en diagonale vers l’avant.
-- Captures : sautent par-dessus un pion adverse en diagonale (avant ou arrière) vers une case vide.
-- Dames : obtenues quand un pion atteint la dernière ligne. Elles se déplacent en diagonale dans toutes les directions, sur plusieurs cases, et capturent à distance.
+- Captures : sautent par-dessus un pion adverse en diagonale avant vers une case vide.
+- Dames : obtenues quand un pion atteint la dernière ligne. Elles se déplacent dans toutes les directions, sur plusieurs cases, et élimine les pion adverse de n'importe quelle diagonal.
 
 # Règles de capture
 - La capture est obligatoire si possible.
-- Les captures peuvent s’enchaîner (multi-sauts).
+- Les captures peuvent s’enchaîner (multi sauts).
 - Si plusieurs options existent, il faut choisir la séquence qui prend le plus de pions.
 
 # Promotion
-- Un pion devient dame dès qu’il atteint la dernière rangée.
+- Un pion devient dame dès qu’il atteint la dernière rangée ennemi.
 - Une dame continue à capturer dans la même séquence si possible.
 
 # Fin de partie
