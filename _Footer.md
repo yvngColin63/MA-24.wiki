@@ -1,4 +1,3 @@
-
 # Plateau
 - Taille : 10x10 cases.
 - Cases jouables : les noires.
